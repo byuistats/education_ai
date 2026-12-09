@@ -1,0 +1,237 @@
+---
+title: "The End of Programmers"
+subtitle: "“The last thing you should ever read—and the last thing I may ever write—about the craft of coding.”"
+author: "Sheon Han · WIRED · November 23, 2026"
+institute:
+  - "[Read the article](https://www.wired.com/story/goodbye-world-the-end-of-programmers/)"
+  - '<span class="title-qr"><img src="assets/qr/ai-programmers.svg" alt="QR code that opens this slide deck"><span class="title-qr-text"><b>Open the slides on your computer</b><a href="https://shortie.fyi/ai-programmers">shortie.fyi/ai-programmers</a></span></span>'
+title-slide-attributes:
+  data-background-color: "#14283a"
+format:
+  revealjs:
+    theme: [default, custom.scss]
+    slide-number: "c/t"
+    embed-resources: true
+    include-in-header:
+      - ../assets/icons/favicon-header.html
+      - og-header.html
+    transition: fade
+    incremental: false
+    center: false
+    footer: "Han · The End of Programmers"
+---
+
+## Not programming. Programmers. {.dark-slide background-color="#14283a"}
+
+<div class="subtitle-line">The author’s thesis, stated up front.</div>
+
+<div class="pull-quote ">
+<blockquote>“While this may not be the end of programming, <span class="hl">it will be the end of programmers.</span>”</blockquote>
+</div>
+
+::: {.source-note}
+Sheon Han, “The End of Programmers,” *WIRED*, November 23, 2026.
+:::
+
+::: {.notes}
+“EARLIER THIS YEAR, it was reported that more than 90 percent of code at companies like Anthropic and Coinbase is written with AI. While this may not be the end of programming, it will be the end of programmers. To keep calling those in this profession “programmers” would be incorrect, since the entity that does the programming is a platoon of agents, with humans at desks prompting something out of them.”
+:::
+
+## The argument
+
+<div class="subtitle-line">A former programmer looks back at what the work gave him, and what it is becoming.</div>
+
+<div class="roadmap">
+<div><span>01</span><p>A reluctant programmer<small>A compromise · Flow · Languages for fun</small></p></div>
+<div><span>02</span><p>Everything changed<small>Belittlingly better · Colleague or tools</small></p></div>
+<div><span>03</span><p>What is lost<small>Operators · No craft · No flow · No curiosity</small></p></div>
+</div>
+
+## A compromise, not a calling
+
+<div class="subtitle-line">He became a programmer for a visa, not for love of code.</div>
+
+<div class="pull-quote ">
+<blockquote>“Becoming a programmer was, for me, <span class="hl">a compromise.</span>”</blockquote>
+</div>
+
+::: {.source-note}
+Sheon Han, “The End of Programmers,” *WIRED*, November 23, 2026.
+:::
+
+::: {.notes}
+“BECOMING A PROGRAMMER was, for me, a compromise. Midway through my junior year of college, it became clear that, as an international student from Korea, I likely wouldn’t be able to stay long after graduation unless I changed my major from philosophy to a STEM field that made me eligible for a visa extension. The obvious choice was computer science, which was already my minor.”
+:::
+
+## Forgetful and alert at once
+
+<div class="subtitle-line">Even so, the work offered a rare mental state.</div>
+
+<div class="pull-quote long">
+<blockquote>“I came to appreciate that programming was a reliable way to enter that elusive mode called flow, <span class="hl">a state in which we’re somehow forgetful and alert at once.</span>”</blockquote>
+</div>
+
+::: {.source-note}
+Sheon Han, “The End of Programmers,” *WIRED*, November 23, 2026.
+:::
+
+::: {.notes}
+“Soon, to my surprise, I found myself programming outside work. After months of tinkering with Haskell, I discovered a book titled Writing a Compiler in Go. Turns out you could even invent a language yourself. I made a few toy languages, useless in practice but invaluable for demystifying how programming languages work. If nothing else, I came to appreciate that programming was a reliable way to enter that elusive mode called flow, a state in which we’re somehow forgetful and alert at once.”
+:::
+
+## Belittlingly better at my job
+
+<div class="subtitle-line">Within a year of AI command-line tools, his own skill was outpaced.</div>
+
+<div class="pull-quote ">
+<blockquote>“Then, in early 2025, AI command-line tools were released. Within a year, they became <span class="hl">massively, belittlingly better at my job.</span>”</blockquote>
+</div>
+
+::: {.source-note}
+Sheon Han, “The End of Programmers,” *WIRED*, November 23, 2026.
+:::
+
+::: {.notes}
+“Everything changed, of course, in November 2022. When ChatGPT arrived, it was a wild card whose impact on the industry was far from obvious. I remember tasking GPT-4 with rewriting a simple JavaScript program in different languages. It performed like Google Translate, instantly and passably. Then, in early 2025, AI command-line tools were released. Within a year, they became massively, belittlingly better at my job.”
+:::
+
+## A colleague or these tools?
+
+<div class="subtitle-line">His test for whether the tools are useful.</div>
+
+<div class="pull-quote long">
+<blockquote>“If you had to choose, for the rest of your life, between a competent colleague and these tools, which would you want? Any programmer worth their salt must acknowledge that <span class="hl">they won’t be as useful to their colleague as these tools are.</span>”</blockquote>
+</div>
+
+::: {.source-note}
+Sheon Han, “The End of Programmers,” *WIRED*, November 23, 2026.
+:::
+
+::: {.notes}
+“Some engineers still labor a great deal to remain unimpressed, quibbling about how “it’s good at X but not yet at Y.” Please. The flaws are there, sure, and guardrails are essential. But a better heuristic for their usefulness would be: If you had to choose, for the rest of your life, between a competent colleague and these tools, which would you want? Any programmer worth their salt must acknowledge that they won’t be as useful to their colleague as these tools are. Even if the colleague were Linus Torvalds, I would choose the LLMs, since they won’t give me hell for asking dumb questions.”
+:::
+
+## Operators, not programmers
+
+<div class="subtitle-line">When the agents write the code, the human sits a step removed.</div>
+
+<div class="pull-quote ">
+<blockquote>“An operator is someone a degree removed from the thing they manipulate. <span class="hl">It’s as if cooks stopped making food and took to writing recipes instead.</span>”</blockquote>
+</div>
+
+::: {.source-note}
+Sheon Han, “The End of Programmers,” *WIRED*, November 23, 2026.
+:::
+
+::: {.notes}
+“An operator is someone a degree removed from the thing they manipulate. It’s as if cooks stopped making food and took to writing recipes instead. This isn’t necessarily something to be defeatist about, and I’m not pessimistic about the quality of engineering. The story of programming is a story of ever higher levels of abstraction, from bytes to assembly to Python.”
+:::
+
+## No longer a craft
+
+<div class="subtitle-line">Control over the last step is what made it craft.</div>
+
+<div class="pull-quote ">
+<blockquote>“But as programmers cede control over the final unit of manipulation, <span class="hl">programming no longer qualifies as a craft.</span>”</blockquote>
+</div>
+
+::: {.source-note}
+Sheon Han, “The End of Programmers,” *WIRED*, November 23, 2026.
+:::
+
+::: {.notes}
+“But as programmers cede control over the final unit of manipulation, programming no longer qualifies as a craft. Hence my disagreement with Simon Willison, otherwise a voice of reason among witless clout chasers in AI discourse, who wrote, “Quitting programming as a career right now because of LLMs would be like quitting carpentry as a career thanks to the invention of the table saw.” With all due respect, this is a flawed analogy, as carpenters working with a table saw are still craftspeople.”
+:::
+
+## The table saw, disputed
+
+<div class="subtitle-line">Two views of whether AI is just another tool.</div>
+
+<div class="quote-pair">
+<div class="pull-quote">
+<blockquote>“Quitting programming as a career right now because of LLMs would be like quitting carpentry as a career <span class="hl">thanks to the invention of the table saw.</span>”</blockquote>
+<div class="attribution">— Simon Willison, as quoted by Han</div>
+</div>
+<div class="pull-quote">
+<blockquote>“With all due respect, this is a flawed analogy, as <span class="hl">carpenters working with a table saw are still craftspeople.</span>”</blockquote>
+<div class="attribution">— Sheon Han</div>
+</div>
+</div>
+
+::: {.source-note}
+Sheon Han, “The End of Programmers,” *WIRED*, November 23, 2026.
+:::
+
+::: {.notes}
+“Hence my disagreement with Simon Willison, otherwise a voice of reason among witless clout chasers in AI discourse…”
+:::
+
+## Suspiciously effortless
+
+<div class="subtitle-line">The struggle that produced flow is gone.</div>
+
+<div class="pull-quote long">
+<blockquote>“…whereas tackling a gnarly bug once meant begging every individual neuron in my brain to do its part, <span class="hl">the work has become suspiciously effortless.</span>”</blockquote>
+</div>
+
+::: {.source-note}
+Sheon Han, “The End of Programmers,” *WIRED*, November 23, 2026.
+:::
+
+::: {.notes}
+“Another loss is that programming no longer induces the flow state—or it induces a shallow sort of flow at best. There’s still a certain “hookedness” to the activity, but whereas tackling a gnarly bug once meant begging every individual neuron in my brain to do its part, the work has become suspiciously effortless. That hookedness may be closer to what the cultural anthropologist Natasha Dow Schüll called, in her book Addiction by Design, the “machine zone,” the trancelike state of the Las Vegas gambler.”
+:::
+
+## Ten hours in Claude Code
+
+<div class="subtitle-line">He keeps producing more code than ever, and cannot stop.</div>
+
+<div class="pull-quote xlong">
+<blockquote>“I’d spent 10 hours in Claude Code. How do I know? I used Claude Code to build a time-tracker for Claude Code usage. This compelled me to write a program, using Claude Code, to block myself from Claude Code… <span class="hl">which I of course tried to undo with Claude Code.</span>”</blockquote>
+</div>
+
+::: {.source-note}
+Sheon Han, “The End of Programmers,” *WIRED*, November 23, 2026.
+:::
+
+::: {.notes}
+“EVEN THOUGH I’VE stopped coding myself, I find I’ve been producing more code than ever before. One Sunday this summer, I was disconcerted to discover that I’d spent 10 hours in Claude Code. How do I know? I used Claude Code to build a time-tracker for Claude Code usage. This compelled me to write a program, using Claude Code, to block myself from Claude Code except for two days a week, which I of course tried to undo with Claude Code.”
+:::
+
+## Borrowed competence
+
+<div class="subtitle-line">Ease with the tools has cost him his curiosity.</div>
+
+<div class="pull-quote ">
+<blockquote>“With this borrowed competence has come <span class="hl">a total loss of interest in learning new languages.</span>”</blockquote>
+</div>
+
+::: {.source-note}
+Sheon Han, “The End of Programmers,” *WIRED*, November 23, 2026.
+:::
+
+::: {.notes}
+“With this borrowed competence has come a total loss of interest in learning new languages. A couple of years ago, an iOS meditation timer app I’d used for years started nudging me with ads, and I resolved to one day learn Swift… But I now know that’s never going to happen, because I’ve already built it knowing zilch about Swift syntax, along with 12 more iOS and Mac apps.”
+:::
+
+## A joy lost to us all {.dark-slide background-color="#14283a"}
+
+<div class="subtitle-line">The author’s conclusion.</div>
+
+<div class="pull-quote long">
+<blockquote>“…after all those languages I enlisted to make my detour more tolerable, I came to appreciate the pleasures of polyglot programming. <span class="hl">As humans cede control to the machine, it’ll be a joy lost to us all.</span>”</blockquote>
+</div>
+
+::: {.source-note}
+Sheon Han, “The End of Programmers,” *WIRED*, November 23, 2026.
+:::
+
+::: {.notes}
+“I’m not too sorry to leave this profession at this moment of nuttiness. But I’ll admit that, after all those languages I enlisted to make my detour more tolerable, I came to appreciate the pleasures of polyglot programming. As humans cede control to the machine, it’ll be a joy lost to us all.”
+:::
+
+## For discussion
+
+<span class="label">Our question</span>
+
+<div class="discussion">If our students’ work becomes operating rather than making, what is the “flow” we most want them to still experience?</div>

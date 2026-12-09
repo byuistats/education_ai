@@ -142,3 +142,16 @@
   slides: 46
   topics: [Tools, VS Code, Codex, Quarto]
   description: "Start with nothing installed: VS Code, Codex, and a small command-line toolbox (Git, uv, Quarto, Playwright, GitHub), with appendices for Claude and a profile of every tool."
+
+- title: "The End of Programmers"
+  folder: ai_end_of_programmers
+  group: "Articles"
+  html: end-of-programmers-slides.html
+  qmd: end-of-programmers-slides.qmd
+  quotes: quotes.md
+  date: 2026-12-09
+  type: Discussion
+  source: "Sheon Han · WIRED"
+  slides: 15
+  topics: [Programming, Craft and flow]
+  description: "A former programmer argues AI will end programmers, not programming, and mourns the craft, flow, and curiosity that go with it."
